@@ -1,4 +1,8 @@
-# Integrate Databricks jobs into your dataflow with prefect-databricks
+> [!NOTE]
+> Active development of this project has moved within PrefectHQ/prefect. The code can be found [here](https://github.com/PrefectHQ/prefect/tree/main/src/integrations/prefect-databricks) and documentation [here](https://docs.prefect.io/latest/integrations/prefect-databricks).
+> Please open issues and PRs against PrefectHQ/prefect instead of this repository.
+
+# `prefect-databricks`
  
 <p align="center">
     <img src="https://user-images.githubusercontent.com/15331990/219822439-70ec82fb-e93a-4983-bec7-8c8250fbb7ac.png">
